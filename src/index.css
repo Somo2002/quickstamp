@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-brand-red: #CC0000; /* Success Red / Bold Red */
+  --color-brand-blue: #000000; /* Switched to Black as primary per theme */
+}
+
+@layer base {
+  body {
+    @apply font-sans text-black bg-white antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tighter font-black uppercase;
+  }
+}
+
+@layer utilities {
+  .bold-border {
+    @apply border-2 border-black;
+  }
+  
+  .hard-shadow {
+    @apply shadow-[8px_8px_0px_0px_rgba(0,0,0,1)];
+  }
+
+  .hard-shadow-sm {
+    @apply shadow-[4px_4px_0px_0px_rgba(0,0,0,1)];
+  }
+
+  .text-huge {
+    @apply text-[80px] leading-[0.85] font-black tracking-tighter uppercase;
+  }
+}
